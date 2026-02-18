@@ -1,0 +1,8 @@
+streamlit
+openai-whisper
+pyannote.audio
+transformers
+torch
+textblob
+ffmpeg-python
+reportlab
